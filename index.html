@@ -1,0 +1,753 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tiramisu Montreal — Luxury Italian Dessert Boutique</title>
+  <meta name="description" content="Authentic Italian handmade tiramisu in Montreal, Quebec. MAPAQ certified luxury dessert boutique using imported mascarpone, Roman espresso, and artisanal craftsmanship." />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Style CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ==========================================
+       HEADER & NAVIGATION
+       ========================================== -->
+  <header class="header">
+    <div class="container nav-container">
+      <a href="#" class="logo">
+        <span class="logo-main">Tiramisù</span>
+        <span class="logo-sub">Montréal</span>
+      </a>
+
+      <nav>
+        <ul class="nav-menu">
+          <li><a href="#story" class="nav-link">Our Story</a></li>
+          <li><a href="#collection" class="nav-link">Collection</a></li>
+          <li><a href="#process" class="nav-link">Crafted</a></li>
+          <li><a href="#gallery" class="nav-link">Gallery</a></li>
+          <li><a href="#reviews" class="nav-link">Reviews</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#order" class="btn btn-primary">Order Inquiry</a>
+        <button class="menu-toggle" id="menu-toggle" aria-label="Toggle Navigation">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-overlay" id="mobile-overlay"></div>
+  <div class="mobile-drawer" id="mobile-drawer">
+    <div>
+      <div style="margin-bottom: 2rem;">
+        <span class="logo-main" style="font-size: 1.8rem;">Tiramisù</span>
+        <span class="logo-sub" style="display: block;">Montréal</span>
+      </div>
+      <ul class="mobile-nav-list">
+        <li><a href="#story" class="mobile-nav-link">Our Story</a></li>
+        <li><a href="#collection" class="mobile-nav-link">Signature Collection</a></li>
+        <li><a href="#process" class="mobile-nav-link">Crafted By Hand</a></li>
+        <li><a href="#gallery" class="mobile-nav-link">Masonry Gallery</a></li>
+        <li><a href="#reviews" class="mobile-nav-link">Client Reviews</a></li>
+        <li><a href="#order" class="mobile-nav-link">Order Inquiry</a></li>
+        <li><a href="#contact" class="mobile-nav-link">Boutique & Location</a></li>
+      </ul>
+    </div>
+    <div style="padding-top: 2rem; border-top: 1px solid var(--border-light);">
+      <span class="badge-gold">MAPAQ Certified Kitchen</span>
+      <p style="font-size: 0.8rem; color: var(--text-muted); margin-top: 0.5rem;">24-Hour Direct Response Guarantee</p>
+    </div>
+  </div>
+
+  <!-- ==========================================
+       HERO SECTION
+       ========================================== -->
+  <section class="hero" id="hero">
+    <div class="hero-bg-accent"></div>
+    <div class="container hero-grid">
+      <div class="hero-content reveal">
+        <div class="hero-badge-wrap">
+          <span class="badge-gold">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            MAPAQ Certified
+          </span>
+          <span style="font-size: 0.8rem; letter-spacing: 0.15em; text-transform: uppercase; color: var(--text-muted);">Montréal, Québec</span>
+        </div>
+
+        <h1 class="hero-headline">
+          A Taste of Italy,<br>
+          <span class="italic">Handcrafted in Montreal</span>
+        </h1>
+
+        <p class="hero-subtext">
+          Authentic Italian tiramisu made with premium imported ingredients, crafted with love, and inspired by timeless family traditions from Treviso.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#order" class="btn btn-gold">
+            Order Now
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+          <a href="#collection" class="btn btn-outline">Discover Collection</a>
+        </div>
+
+        <div class="hero-stats">
+          <div class="stat-item">
+            <h4>100%</h4>
+            <p>Imported Savoiardi</p>
+          </div>
+          <div class="stat-item">
+            <h4>24h</h4>
+            <p>Fresh Prep Lead Time</p>
+          </div>
+          <div class="stat-item">
+            <h4>5.0★</h4>
+            <p>Client Rating</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-image-wrapper reveal">
+        <div class="hero-img-frame">
+          <img src="https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?auto=format&fit=crop&w=1200&q=80" alt="Artisanal Handcrafted Italian Tiramisu in Montreal" />
+        </div>
+        <div class="hero-floating-card">
+          <div class="floating-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s-8-4.5-8-11.8A8 8 0 0 1 12 2a8 8 0 0 1 8 8.2c0 7.3-8 11.8-8 11.8z"/><circle cx="12" cy="10" r="3"/></svg>
+          </div>
+          <div class="floating-text">
+            <h5>Handmade Daily</h5>
+            <p>Fresh Lombardy Mascarpone</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       EDITORIAL TICKER STRIP
+       ========================================== -->
+  <div class="editorial-strip">
+    <div class="ticker-track">
+      <div class="ticker-item"><span class="gold">Tiramisu Montreal</span> • Authentic Italian Heritage</div>
+      <div class="ticker-dot"></div>
+      <div class="ticker-item">100% Imported Italian Savoiardi & Mascarpone</div>
+      <div class="ticker-dot"></div>
+      <div class="ticker-item"><span class="gold">MAPAQ Certified Kitchen</span></div>
+      <div class="ticker-dot"></div>
+      <div class="ticker-item">Handcrafted Daily in Small Batches</div>
+      <div class="ticker-dot"></div>
+      <div class="ticker-item">24-Hour Direct Response Guarantee</div>
+      <div class="ticker-dot"></div>
+      <!-- Duplicated for infinite marquee loop -->
+      <div class="ticker-item"><span class="gold">Tiramisu Montreal</span> • Authentic Italian Heritage</div>
+      <div class="ticker-dot"></div>
+      <div class="ticker-item">100% Imported Italian Savoiardi & Mascarpone</div>
+      <div class="ticker-dot"></div>
+      <div class="ticker-item"><span class="gold">MAPAQ Certified Kitchen</span></div>
+      <div class="ticker-dot"></div>
+      <div class="ticker-item">Handcrafted Daily in Small Batches</div>
+      <div class="ticker-dot"></div>
+    </div>
+  </div>
+
+  <!-- ==========================================
+       OUR STORY SECTION
+       ========================================== -->
+  <section class="story-section section-padding" id="story">
+    <div class="container">
+      <div class="story-grid">
+        <div class="story-images reveal">
+          <div class="story-img story-img-1">
+            <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=800&q=80" alt="Pastry Preparation" />
+          </div>
+          <div class="story-img story-img-2">
+            <img src="https://images.unsplash.com/photo-1541167760496-1628856ab772?auto=format&fit=crop&w=800&q=80" alt="Italian Espresso Pot" />
+          </div>
+          <div class="story-seal">
+            <span class="year">2021</span>
+            <span class="label">Montreal</span>
+          </div>
+        </div>
+
+        <div class="story-body reveal">
+          <div class="section-tag">L'Arte del Tiramisù</div>
+          <h2 class="section-title">Rooted in Italian Tradition, Refined in Montreal</h2>
+          
+          <p>
+            Tiramisu Montreal was born out of a passionate quest for uncompromising authenticity. Inspired by Northern Italy’s classic pasticcerie in Milan and Treviso, our boutique elevates the humble tiramisu into a luxurious sensory journey.
+          </p>
+          <p>
+            Every single batch is made to order. We dip crisp Italian Savoiardi ladyfingers in freshly pulled dark Roman espresso, layer them with velvety mascarpone whipped from fresh cream, and finish each piece with a delicate dusting of cocoa powder.
+          </p>
+
+          <div class="story-quote">
+            <p>“Tiramisù literally translates to 'pick me up' — a moment of pure bliss, warmth, and Italian romance.”</p>
+            <span>— Master Artisan Pastry Chef</span>
+          </div>
+
+          <div style="display: flex; gap: 1rem; align-items: center; margin-top: 2rem;">
+            <a href="#collection" class="btn btn-primary">Explore Flavors</a>
+            <span class="badge-gold">MAPAQ Verified Hygiene</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       SIGNATURE COLLECTION SECTION
+       ========================================== -->
+  <section class="collection-section section-padding" id="collection">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-tag">Collezione Esclusiva</div>
+        <h2 class="section-title">Signature Tiramisu Collection</h2>
+        <p class="section-subtitle">Delicately balanced textures and rich Italian flavors, assembled by hand for your most memorable moments.</p>
+      </div>
+
+      <!-- Filter Tabs -->
+      <div class="collection-filters reveal">
+        <button class="filter-btn active" data-filter="all">All Flavors</button>
+        <button class="filter-btn" data-filter="classic">Classic</button>
+        <button class="filter-btn" data-filter="specialty">Specialty</button>
+        <button class="filter-btn" data-filter="seasonal">Seasonal</button>
+      </div>
+
+      <!-- Product Cards Grid -->
+      <div class="collection-grid">
+        <!-- Product 1 -->
+        <div class="product-card reveal" data-category="classic">
+          <div class="product-img-wrap">
+            <img src="https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?auto=format&fit=crop&w=800&q=80" alt="Classic Italian Tiramisu" />
+            <span class="product-tag">Bestseller</span>
+          </div>
+          <div class="product-content">
+            <div class="product-header">
+              <h3 class="product-title">Classic Italian</h3>
+              <span class="product-price">$65 CAD</span>
+            </div>
+            <p class="product-desc">The timeless recipe: imported Italian Savoiardi dipped in dark Roman espresso, layered with silky mascarpone cream and dusting of dark cocoa.</p>
+            <div class="product-ingredients">
+              <span class="ingredient-chip">Savoiardi</span>
+              <span class="ingredient-chip">Roman Espresso</span>
+              <span class="ingredient-chip">Lombardy Mascarpone</span>
+              <span class="ingredient-chip">Valrhona Cocoa</span>
+            </div>
+            <div class="product-footer">
+              <span style="font-size: 0.8rem; color: var(--text-muted);">Medium (serves 6-8)</span>
+              <a href="#order" class="btn btn-outline" style="padding: 0.5rem 1.25rem; font-size: 0.75rem;">Inquire</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 2 -->
+        <div class="product-card reveal" data-category="specialty">
+          <div class="product-img-wrap">
+            <img src="https://images.unsplash.com/photo-1587314168485-3236d6710814?auto=format&fit=crop&w=800&q=80" alt="Pistachio di Bronte Tiramisu" />
+            <span class="product-tag" style="background-color: var(--accent-sage-light); color: var(--accent-sage);">Gourmet</span>
+          </div>
+          <div class="product-content">
+            <div class="product-header">
+              <h3 class="product-title">Pistachio di Bronte</h3>
+              <span class="product-price">$75 CAD</span>
+            </div>
+            <p class="product-desc">Infused with 100% pure Sicilian pistachio cream from Bronte, topped with crushed green pistachios and white chocolate shavings.</p>
+            <div class="product-ingredients">
+              <span class="ingredient-chip">Bronte Pistachio</span>
+              <span class="ingredient-chip">Mascarpone</span>
+              <span class="ingredient-chip">White Chocolate</span>
+              <span class="ingredient-chip">Crushed Nuts</span>
+            </div>
+            <div class="product-footer">
+              <span style="font-size: 0.8rem; color: var(--text-muted);">Medium (serves 6-8)</span>
+              <a href="#order" class="btn btn-outline" style="padding: 0.5rem 1.25rem; font-size: 0.75rem;">Inquire</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 3 -->
+        <div class="product-card reveal" data-category="specialty">
+          <div class="product-img-wrap">
+            <img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=800&q=80" alt="Dark Chocolate & Roasted Hazelnut Tiramisu" />
+            <span class="product-tag">Decadent</span>
+          </div>
+          <div class="product-content">
+            <div class="product-header">
+              <h3 class="product-title">Dark Cocoa & Hazelnut</h3>
+              <span class="product-price">$70 CAD</span>
+            </div>
+            <p class="product-desc">For chocolate purists: 70% dark Valrhona chocolate ganache combined with toasted Piedmont hazelnut praline and mascarpone.</p>
+            <div class="product-ingredients">
+              <span class="ingredient-chip">70% Valrhona</span>
+              <span class="ingredient-chip">Piedmont Hazelnut</span>
+              <span class="ingredient-chip">Espresso Dip</span>
+              <span class="ingredient-chip">Cream</span>
+            </div>
+            <div class="product-footer">
+              <span style="font-size: 0.8rem; color: var(--text-muted);">Medium (serves 6-8)</span>
+              <a href="#order" class="btn btn-outline" style="padding: 0.5rem 1.25rem; font-size: 0.75rem;">Inquire</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 4 -->
+        <div class="product-card reveal" data-category="seasonal">
+          <div class="product-img-wrap">
+            <img src="https://images.unsplash.com/photo-1551024709-8f23befc6f87?auto=format&fit=crop&w=800&q=80" alt="Amaretto & Wild Berry Tiramisu" />
+            <span class="product-tag" style="background-color: #FDF2F0; color: #D8A798;">Summer Special</span>
+          </div>
+          <div class="product-content">
+            <div class="product-header">
+              <h3 class="product-title">Amaretto & Wild Berry</h3>
+              <span class="product-price">$72 CAD</span>
+            </div>
+            <p class="product-desc">Infused with premium Disaronno Amaretto liqueur and layered with fresh local Quebec wild berries for a light, floral sweetness.</p>
+            <div class="product-ingredients">
+              <span class="ingredient-chip">Disaronno Amaretto</span>
+              <span class="ingredient-chip">Quebec Berries</span>
+              <span class="ingredient-chip">Light Mascarpone</span>
+            </div>
+            <div class="product-footer">
+              <span style="font-size: 0.8rem; color: var(--text-muted);">Medium (serves 6-8)</span>
+              <a href="#order" class="btn btn-outline" style="padding: 0.5rem 1.25rem; font-size: 0.75rem;">Inquire</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 5 -->
+        <div class="product-card reveal" data-category="specialty">
+          <div class="product-img-wrap">
+            <img src="https://images.unsplash.com/photo-1536256263959-770b48d82b0a?auto=format&fit=crop&w=800&q=80" alt="Ceremonial Uji Matcha Tiramisu" />
+            <span class="product-tag">Modern Artisan</span>
+          </div>
+          <div class="product-content">
+            <div class="product-header">
+              <h3 class="product-title">Ceremonial Uji Matcha</h3>
+              <span class="product-price">$70 CAD</span>
+            </div>
+            <p class="product-desc">First-harvest Ceremonial Grade Uji Matcha soaked ladyfingers with silky vanilla bean mascarpone and fine green tea powder dusting.</p>
+            <div class="product-ingredients">
+              <span class="ingredient-chip">Uji Matcha</span>
+              <span class="ingredient-chip">Vanilla Bean</span>
+              <span class="ingredient-chip">Lombardy Cream</span>
+            </div>
+            <div class="product-footer">
+              <span style="font-size: 0.8rem; color: var(--text-muted);">Medium (serves 6-8)</span>
+              <a href="#order" class="btn btn-outline" style="padding: 0.5rem 1.25rem; font-size: 0.75rem;">Inquire</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 6 -->
+        <div class="product-card reveal" data-category="seasonal">
+          <div class="product-img-wrap">
+            <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=800&q=80" alt="Limoncello d'Amalfi Tiramisu" />
+            <span class="product-tag">Refreshing</span>
+          </div>
+          <div class="product-content">
+            <div class="product-header">
+              <h3 class="product-title">Limoncello d'Amalfi</h3>
+              <span class="product-price">$70 CAD</span>
+            </div>
+            <p class="product-desc">Zesty Amalfi lemon curd and house-made Limoncello liqueur syrup paired with whipped mascarpone for a bright Mediterranean finish.</p>
+            <div class="product-ingredients">
+              <span class="ingredient-chip">Amalfi Lemon Zest</span>
+              <span class="ingredient-chip">Limoncello Syrup</span>
+              <span class="ingredient-chip">Ladyfingers</span>
+            </div>
+            <div class="product-footer">
+              <span style="font-size: 0.8rem; color: var(--text-muted);">Medium (serves 6-8)</span>
+              <a href="#order" class="btn btn-outline" style="padding: 0.5rem 1.25rem; font-size: 0.75rem;">Inquire</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       CRAFTED BY HAND / PROCESS SECTION
+       ========================================== -->
+  <section class="process-section section-padding" id="process">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-tag" style="color: var(--accent-gold);">Il Nostro Metodo</div>
+        <h2 class="section-title" style="color: var(--text-light);">Crafted By Hand</h2>
+        <p class="section-subtitle" style="color: var(--text-light-muted);">Uncompromising commitment to authenticity in four delicate artisanal steps.</p>
+      </div>
+
+      <div class="process-grid">
+        <div class="process-card reveal">
+          <div class="process-num">01</div>
+          <h3 class="process-title">Roman Espresso Brew</h3>
+          <p class="process-desc">We pull fresh double shots of dark Roman roasted espresso beans for an intense coffee aroma that gently saturates the Savoiardi.</p>
+        </div>
+
+        <div class="process-card reveal">
+          <div class="process-num">02</div>
+          <h3 class="process-title">Lombardy Mascarpone Whip</h3>
+          <p class="process-desc">Imported mascarpone cheese is whipped gently with fresh Quebec farm eggs and pure cane sugar into a feather-light velvety cream.</p>
+        </div>
+
+        <div class="process-card reveal">
+          <div class="process-num">03</div>
+          <h3 class="process-title">Artisanal Assembly</h3>
+          <p class="process-desc">Ladyfingers are individually dipped for exactly two seconds to retain structural balance before being carefully layered by hand.</p>
+        </div>
+
+        <div class="process-card reveal">
+          <div class="process-num">04</div>
+          <h3 class="process-title">Valrhona Cocoa Dusting</h3>
+          <p class="process-desc">Just prior to delivery, each tin is generously dusted with Dutch-processed dark cocoa powder and rested for optimal flavor infusion.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       MASONRY GALLERY SECTION
+       ========================================== -->
+  <section class="gallery-section section-padding" id="gallery">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-tag">Galleria D'Arte</div>
+        <h2 class="section-title">The Boutique Visual Gallery</h2>
+        <p class="section-subtitle">Click any photography piece to view detailed close-ups of our artisanal pastry craft.</p>
+      </div>
+
+      <div class="gallery-grid">
+        <div class="gallery-item wide reveal">
+          <img src="https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?auto=format&fit=crop&w=1200&q=80" alt="Tiramisu Closeup" />
+          <div class="gallery-overlay">
+            <h4>Hand-Dusted Dark Cocoa Finish</h4>
+            <p>Boutique Signature</p>
+          </div>
+        </div>
+
+        <div class="gallery-item reveal">
+          <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=800&q=80" alt="Fresh Espresso Pour" />
+          <div class="gallery-overlay">
+            <h4>Dark Roman Roasted Espresso</h4>
+            <p>Ingredients</p>
+          </div>
+        </div>
+
+        <div class="gallery-item reveal">
+          <img src="https://images.unsplash.com/photo-1587314168485-3236d6710814?auto=format&fit=crop&w=800&q=80" alt="Pistachio Tiramisu Detail" />
+          <div class="gallery-overlay">
+            <h4>Bronte Pistachio Cream</h4>
+            <p>Specialty Collection</p>
+          </div>
+        </div>
+
+        <div class="gallery-item wide reveal">
+          <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1200&q=80" alt="Boutique Atmosphere" />
+          <div class="gallery-overlay">
+            <h4>Old Montreal Order Pickup Point</h4>
+            <p>Atmosphere</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lightbox Modal -->
+  <div class="lightbox" id="lightbox">
+    <div class="lightbox-content">
+      <button class="lightbox-close" id="lightbox-close" aria-label="Close Lightbox">&times;</button>
+      <img src="" alt="Gallery Preview" class="lightbox-img" id="lightbox-img" />
+      <div class="lightbox-caption" id="lightbox-caption"></div>
+    </div>
+  </div>
+
+  <!-- ==========================================
+       TESTIMONIALS & REVIEWS
+       ========================================== -->
+  <section class="reviews-section section-padding" id="reviews">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-tag">Recensioni Clienti</div>
+        <h2 class="section-title">Words From Our Dessert Connoisseurs</h2>
+        <p class="section-subtitle">Read feedback from our valued clients across Old Montreal, Westmount, and Outremont.</p>
+      </div>
+
+      <div class="reviews-carousel">
+        <div class="review-card reveal">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-quote">“Without a doubt, the most authentic tiramisu I have tasted outside of Venice. The mascarpone is unbelievably light, and the cocoa finish is perfection.”</p>
+          <div class="review-author">
+            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=200&q=80" alt="Camille L." class="author-avatar" />
+            <div class="author-info">
+              <h5>Camille L.</h5>
+              <p>Verified Client • Old Montreal</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="review-card reveal">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-quote">“We ordered the Pistachio di Bronte for our family dinner. The presentation in the glass boutique tin was breathtaking and every bite melted in our mouths.”</p>
+          <div class="review-author">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80" alt="Antoine M." class="author-avatar" />
+            <div class="author-info">
+              <h5>Antoine M.</h5>
+              <p>Verified Client • Westmount</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="review-card reveal">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-quote">“The 24-hour response rate and flawless MAPAQ hygiene standard gave us complete peace of mind. Absolute perfection in artisanal pastry.”</p>
+          <div class="review-author">
+            <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=200&q=80" alt="Geneviève P." class="author-avatar" />
+            <div class="author-info">
+              <h5>Geneviève P.</h5>
+              <p>Verified Client • Outremont</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       ORDER TODAY / DIRECT INQUIRY SECTION
+       ========================================== -->
+  <section class="order-section section-padding" id="order">
+    <div class="container">
+      <div class="order-grid">
+        <div class="order-info reveal">
+          <div class="section-tag" style="color: var(--accent-gold);">Ordina Ora</div>
+          <h2 class="section-title">Reserve Your Handcrafted Tiramisu</h2>
+          <p style="font-size: 1.05rem; line-height: 1.7; margin-bottom: 2rem;">
+            Because all our desserts are freshly prepared by hand daily, we require advance notice for pickup or Montreal delivery. Submit your direct inquiry below and our team will respond within 24 hours.
+          </p>
+
+          <ul class="order-perks">
+            <li class="order-perk-item">
+              <div class="order-perk-icon">✓</div>
+              <span><strong>MAPAQ Certified Hygiene</strong> & Sanitation Standards</span>
+            </li>
+            <li class="order-perk-item">
+              <div class="order-perk-icon">✓</div>
+              <span><strong>24-Hour Direct Response</strong> Guarantee</span>
+            </li>
+            <li class="order-perk-item">
+              <div class="order-perk-icon">✓</div>
+              <span>Custom Gift Packaging & Ribbon Wrapping Available</span>
+            </li>
+          </ul>
+
+          <div style="padding: 1.5rem; background: rgba(255, 255, 255, 0.04); border-radius: var(--radius-md); border: 1px solid rgba(255, 255, 255, 0.1);">
+            <p style="font-size: 0.85rem; color: var(--accent-gold); margin-bottom: 0.25rem;">Direct Messaging & Custom Orders</p>
+            <p style="font-size: 0.9rem; color: var(--text-light-muted);">For large events, weddings, or corporate gifts, message us directly via Instagram <strong>@tiramisumontreal</strong> or form submission.</p>
+          </div>
+        </div>
+
+        <div class="order-form-container reveal">
+          <h3 style="font-family: var(--font-serif); font-size: 1.8rem; color: var(--text-light); margin-bottom: 1.5rem; text-align: center;">Direct Order Inquiry</h3>
+
+          <form id="order-form">
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label" for="client-name">Full Name *</label>
+                <input type="text" id="client-name" class="form-control" placeholder="e.g. Marie Laurent" required />
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="client-email">Email Address *</label>
+                <input type="email" id="client-email" class="form-control" placeholder="e.g. marie@example.com" required />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label" for="order-flavor">Select Flavor *</label>
+                <select id="order-flavor" class="form-control" required>
+                  <option value="classic">Classic Italian ($65 CAD)</option>
+                  <option value="pistachio">Pistachio di Bronte ($75 CAD)</option>
+                  <option value="chocolate">Dark Cocoa & Hazelnut ($70 CAD)</option>
+                  <option value="amaretto">Amaretto & Wild Berry ($72 CAD)</option>
+                  <option value="matcha">Ceremonial Uji Matcha ($70 CAD)</option>
+                  <option value="limoncello">Limoncello d'Amalfi ($70 CAD)</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="order-size">Portion Size *</label>
+                <select id="order-size" class="form-control" required>
+                  <option value="small">Small Tray (serves 3-4)</option>
+                  <option value="medium" selected>Medium Tray (serves 6-8)</option>
+                  <option value="party">Large Party Tin (serves 12-15)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label" for="order-date">Preferred Pickup/Delivery Date *</label>
+                <input type="date" id="order-date" class="form-control" required />
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="order-type">Service Type</label>
+                <select id="order-type" class="form-control">
+                  <option value="pickup">Boutique Pickup (Montreal)</option>
+                  <option value="delivery">Montreal Hand Delivery</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="order-notes">Special Requests / Gift Message</label>
+              <textarea id="order-notes" class="form-control" placeholder="E.g. Dietary considerations, gift card inscription..."></textarea>
+            </div>
+
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5rem; padding: 0.75rem 1rem; background: rgba(255,255,255,0.05); border-radius: var(--radius-sm);">
+              <span style="font-size: 0.85rem; color: var(--text-light-muted);">Estimated Price:</span>
+              <span id="calculated-price" style="font-family: var(--font-serif); font-size: 1.4rem; color: var(--accent-gold); font-weight: 600;">$65 CAD</span>
+            </div>
+
+            <button type="submit" class="btn btn-gold" style="width: 100%;">
+              Send Order Inquiry
+            </button>
+
+            <div class="form-success-message" id="form-success">
+              Grazie! Your inquiry has been sent successfully. We will reply within 24 hours.
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       CONTACT & LOCATION
+       ========================================== -->
+  <section class="contact-section section-padding" id="contact">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-card reveal">
+          <div class="section-tag">Contatti</div>
+          <h2 class="section-title" style="font-size: 2.25rem; margin-bottom: 2rem;">Visit & Contact Us</h2>
+
+          <div class="contact-item">
+            <div class="contact-icon">📍</div>
+            <div class="contact-details">
+              <h5>Boutique Atelier</h5>
+              <p>Old Montreal & Mile End Pickup Atelier<br>Montreal, QC H2Y 1V4</p>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon">✉️</div>
+            <div class="contact-details">
+              <h5>Direct Inquiries</h5>
+              <p>ciao@tiramisumontreal.ca<br>Response guaranteed within 24 hours</p>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon">📸</div>
+            <div class="contact-details">
+              <h5>Instagram Direct Message</h5>
+              <p>@tiramisumontreal<br>Direct messaging open 7 days a week</p>
+            </div>
+          </div>
+
+          <div class="contact-item" style="margin-bottom: 0;">
+            <div class="contact-icon">🛡️</div>
+            <div class="contact-details">
+              <h5>Certifications</h5>
+              <p>MAPAQ Food Safety Certified Kitchen • License #QC-98421</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="map-placeholder reveal">
+          <div class="map-badge">
+            <h4 style="font-family: var(--font-serif); font-size: 1.3rem; color: var(--text-primary); margin-bottom: 0.25rem;">Montréal Atelier</h4>
+            <p style="font-size: 0.85rem; color: var(--text-secondary);">Fresh pickup by appointment only</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       FOOTER
+       ========================================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="logo">
+            <span class="logo-main">Tiramisù</span>
+            <span class="logo-sub">Montréal</span>
+          </a>
+          <p>
+            A luxury Italian dessert boutique bringing authentic, handmade tiramisu to Montreal with imported Italian ingredients and timeless craftsmanship.
+          </p>
+        </div>
+
+        <div>
+          <h4 class="footer-title">Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="#story">Our Story</a></li>
+            <li><a href="#collection">Collection</a></li>
+            <li><a href="#process">Crafted By Hand</a></li>
+            <li><a href="#gallery">Visual Gallery</a></li>
+            <li><a href="#reviews">Client Reviews</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-title">Flavors</h4>
+          <ul class="footer-links">
+            <li><a href="#collection">Classic Italian</a></li>
+            <li><a href="#collection">Pistachio di Bronte</a></li>
+            <li><a href="#collection">Dark Cocoa & Hazelnut</a></li>
+            <li><a href="#collection">Amaretto & Wild Berry</a></li>
+            <li><a href="#collection">Limoncello d'Amalfi</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-title">Certification & Safety</h4>
+          <p style="font-size: 0.85rem; color: var(--text-light-muted); line-height: 1.6; margin-bottom: 1rem;">
+            Prepared in a MAPAQ certified kitchen under strict health and safety guidelines.
+          </p>
+          <span class="badge-gold">MAPAQ Certified</span>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="current-year">2026</span> TIRAMISU MONTREAL. All Rights Reserved.</p>
+        <p>Made with Love in Montreal, QC</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to top button -->
+  <button class="back-to-top" id="back-to-top" aria-label="Back to top">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 15l-6-6-6 6"/></svg>
+  </button>
+
+  <!-- Script JS -->
+  <script src="script.js" defer></script>
+</body>
+</html>
